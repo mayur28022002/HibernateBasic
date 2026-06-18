@@ -1,0 +1,15 @@
+package hibernateconnection2;
+
+import javax.persistence.EntityManager;
+import javax.persistence.EntityManagerFactory;
+import javax.persistence.Persistence;
+
+public class Connection {
+
+    private static final EntityManagerFactory emf =
+            Persistence.createEntityManagerFactory("postgres");
+
+    public static EntityManager getEntityManager() {
+        return emf.createEntityManager();
+    }
+}
